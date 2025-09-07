@@ -69,3 +69,6 @@ todo-js/
 ## 授權
 
 此專案僅供學習和個人使用。
+
+Practice: add a line for git walkthroughPractice: add a line for git walkthrough
+Practice: add a line for git walkthrough
