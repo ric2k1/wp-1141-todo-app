@@ -72,3 +72,7 @@ todo-js/
 
 Practice: add a line for git walkthroughPractice: add a line for git walkthrough
 Practice: add a line for git walkthrough
+Practice: add a line for git walkthroughPractice: add a line for git walkthrough
+Practice: add a line for git walkthrough
+Practice: add a line for git walkthroughPractice: add a line for git walkthrough
+Practice: add a line for git walkthrough
